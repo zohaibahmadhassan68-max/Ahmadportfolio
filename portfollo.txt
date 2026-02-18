@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Ahmad Naeem | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav>
+        <h2 class="logo">Ahmad Naeem</h2>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <h1>Hello, I'm Ahmad Naeem</h1>
+        <p>Front-End Developer (HTML & CSS)</p>
+        <a href="#contact" class="btn">Contact Me</a>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+        <h2>About Me</h2>
+        <p>
+            My name is Ahmad Naeem. I am 21 years old and I studied at 
+            Riphah International University, Faisalabad.
+            I am passionate about web development and creating clean,
+            responsive websites using HTML and CSS.
+        </p>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills">
+        <h2>My Skills</h2>
+        <div class="project-card">
+            <h3>HTML</h3>
+            <p>Building structured and semantic websites.</p>
+        </div>
+
+        <div class="project-card">
+            <h3>CSS</h3>
+            <p>Styling responsive and modern web designs.</p>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <h2>Contact Me</h2>
+        <p>Email: your-email@gmail.com</p>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Ahmad Naeem. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
